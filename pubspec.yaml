@@ -1,0 +1,97 @@
+
+# name: student_app
+# description: "A new Flutter project."
+# publish_to: 'none'
+
+# version: 1.0.0+1
+
+# environment:
+#   sdk: ^3.10.3
+
+# dependencies:
+#   flutter:
+#     sdk: flutter
+
+#   cupertino_icons: ^1.0.8
+
+#   google_fonts: ^6.3.0
+#   dio: ^5.9.0
+#   flutter_secure_storage: ^9.2.4
+#   get_it: ^8.0.3
+#   shared_preferences: ^2.5.3
+#   connectivity_plus: ^7.0.0
+#   flutter_bloc: ^9.1.1
+#   shimmer: ^3.0.0
+#   equatable: ^2.0.7
+#   hive: ^2.2.3
+#   hive_flutter: ^1.1.0
+#   dartz: ^0.10.1
+#   intl: ^0.20.2
+#   percent_indicator: ^4.2.5
+#   socket_io_client: ^3.1.2
+#   fl_chart: ^1.1.1
+#   flutter_slidable: ^4.0.1
+#   timeago: ^3.7.1
+#   fluttertoast: ^8.2.14
+#   flutter_localizations:
+#   flutter_easyloading: ^3.0.5
+
+# dev_dependencies:
+#   flutter_test:
+#     sdk: flutter
+
+#   flutter_lints: ^6.0.0
+#   build_runner: ^2.4.13
+#   hive_generator: ^2.0.1
+
+# flutter:
+#   uses-material-design: true
+name: student_app
+description: "A new Flutter project."
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.10.3
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  flutter_localizations:
+    sdk: flutter
+
+  cupertino_icons: ^1.0.8
+  google_fonts: ^6.3.0
+  dio: ^5.9.0
+  flutter_secure_storage: ^9.2.4
+  get_it: ^8.0.3
+  shared_preferences: ^2.5.3
+  connectivity_plus: ^7.0.0
+  flutter_bloc: ^9.1.1
+  shimmer: ^3.0.0
+  equatable: ^2.0.7
+  hive: ^2.2.3
+  hive_flutter: ^1.1.0
+  dartz: ^0.10.1
+  intl: ^0.20.2
+  percent_indicator: ^4.2.5
+  socket_io_client: ^3.1.2
+  fl_chart: ^1.1.1
+  flutter_slidable: ^4.0.1
+  timeago: ^3.7.1
+  url_launcher: ^6.3.2 
+  fluttertoast: ^8.2.14
+  flutter_easyloading: ^3.0.5
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+  flutter_lints: ^6.0.0
+  build_runner: ^2.4.13
+  hive_generator: ^2.0.1
+
+flutter:
+  uses-material-design: true
